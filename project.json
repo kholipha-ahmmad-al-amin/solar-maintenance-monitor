@@ -1,0 +1,17 @@
+{
+  "number": 311,
+  "name": "solar-maintenance-monitor",
+  "title": "Solar Maintenance Monitor",
+  "niche": "solar asset maintenance scheduling",
+  "target_user": "energy operators",
+  "primary_skill": "Python forecasting",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "monitor a stream of records and surface threshold changes for solar asset maintenance scheduling.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain solar-maintenance addresses solar asset maintenance scheduling; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 32,
+  "workflow_index": 1
+}
